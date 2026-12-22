@@ -65,6 +65,8 @@ export interface AuthMessages {
   saveToAccount: string;
   savedToAccount: string;
   saveFailed: string;
+  continueWithGoogle: string;
+  orDivider: string;
 }
 
 const authMessages: Record<Locale, AuthMessages> = {
@@ -131,6 +133,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "Save to My Account",
     savedToAccount: "Saved to your account",
     saveFailed: "Could not save. Please try again.",
+    continueWithGoogle: "Continue with Google",
+    orDivider: "or",
   },
   zh: {
     signIn: "登录",
@@ -195,6 +199,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "保存到个人中心",
     savedToAccount: "已保存到个人中心",
     saveFailed: "保存失败，请重试。",
+    continueWithGoogle: "使用 Google 账号登录",
+    orDivider: "或",
   },
   ja: {
     signIn: "ログイン",
@@ -259,6 +265,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "マイページに保存",
     savedToAccount: "マイページに保存しました",
     saveFailed: "保存に失敗しました。もう一度お試しください。",
+    continueWithGoogle: "Google アカウントで続行",
+    orDivider: "または",
   },
   ko: {
     signIn: "로그인",
@@ -323,6 +331,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "마이페이지에 저장",
     savedToAccount: "마이페이지에 저장되었습니다",
     saveFailed: "저장하지 못했습니다. 다시 시도해 주세요.",
+    continueWithGoogle: "Google 계정으로 계속하기",
+    orDivider: "또는",
   },
   es: {
     signIn: "Iniciar sesión",
@@ -387,6 +397,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "Guardar en mi cuenta",
     savedToAccount: "Guardada en tu cuenta",
     saveFailed: "No se pudo guardar. Inténtalo de nuevo.",
+    continueWithGoogle: "Continuar con Google",
+    orDivider: "o",
   },
   fr: {
     signIn: "Se connecter",
@@ -451,6 +463,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "Enregistrer dans mon compte",
     savedToAccount: "Enregistrée dans votre compte",
     saveFailed: "Échec de l'enregistrement. Veuillez réessayer.",
+    continueWithGoogle: "Continuer avec Google",
+    orDivider: "ou",
   },
   de: {
     signIn: "Anmelden",
@@ -515,6 +529,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "In meinem Konto speichern",
     savedToAccount: "In deinem Konto gespeichert",
     saveFailed: "Speichern fehlgeschlagen. Bitte versuche es erneut.",
+    continueWithGoogle: "Mit Google fortfahren",
+    orDivider: "oder",
   },
   pt: {
     signIn: "Entrar",
@@ -579,6 +595,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "Salvar na minha conta",
     savedToAccount: "Salva na sua conta",
     saveFailed: "Não foi possível salvar. Tente novamente.",
+    continueWithGoogle: "Continuar com o Google",
+    orDivider: "ou",
   },
   ru: {
     signIn: "Войти",
@@ -643,6 +661,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "Сохранить в аккаунт",
     savedToAccount: "Сохранено в аккаунте",
     saveFailed: "Не удалось сохранить. Попробуйте ещё раз.",
+    continueWithGoogle: "Продолжить с Google",
+    orDivider: "или",
   },
   ar: {
     signIn: "تسجيل الدخول",
@@ -707,6 +727,8 @@ const authMessages: Record<Locale, AuthMessages> = {
     saveToAccount: "حفظ في حسابي",
     savedToAccount: "تم الحفظ في حسابك",
     saveFailed: "تعذر الحفظ. يرجى المحاولة مرة أخرى.",
+    continueWithGoogle: "المتابعة باستخدام Google",
+    orDivider: "أو",
   },
 };
 
