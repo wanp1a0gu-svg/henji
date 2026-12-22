@@ -42,6 +42,7 @@ export type CloudLike = {
     getSession: () => Promise<{ data: { session: any } }>;
     onAuthStateChange: (cb: (event: string, session: any) => void) => () => void;
     signInWithPassword: (args: { email: string; password: string }) => Promise<{ error: any }>;
+    signInWithOAuth?: (args: { provider: "google"; redirectTo?: string }) => Promise<{ error: any }>;
     signOut: () => Promise<{ error: any }>;
     resetPasswordForEmail: (arg: string | { email: string }) => Promise<{ data: any; error: any }>;
     resetPasswordForOld: (args: { oldPassword: string; newPassword: string }) => Promise<{ error: any }>;
@@ -78,6 +79,16 @@ export function createSupabaseCloud(url: string, anonKey: string): CloudLike {
 
       signInWithPassword: async ({ email, password }) => {
         const { error } = await sb.auth.signInWithPassword({ email, password });
+        return { error };
+      },
+
+      signInWithOAuth: async ({ provider, redirectTo }) => {
+        const { error } = await sb.auth.signInWithOAuth({
+          provider,
+          options: {
+            redirectTo: redirectTo || (typeof window !== "undefined" ? window.location.href.split("#")[0] : undefined),
+          },
+        });
         return { error };
       },
 
