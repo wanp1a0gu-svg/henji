@@ -63,6 +63,26 @@ export function AuthModal({
 
   const emailOk = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
 
+  const supportsGoogle = typeof getCloud().auth.signInWithOAuth === "function";
+
+  const submitGoogleLogin = async () => {
+    setError("");
+    setNotice("");
+    setBusy(true);
+    try {
+      const { error: err } = await getCloud().auth.signInWithOAuth({
+        provider: "google",
+      });
+      if (err) {
+        setError(err.message || m.errGeneric);
+        setBusy(false);
+      }
+    } catch {
+      setError(m.errGeneric);
+      setBusy(false);
+    }
+  };
+
   /* ---------------- password login ---------------- */
   const submitPasswordLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -223,6 +243,31 @@ export function AuthModal({
 
         {view === "signin" && (
           <>
+            {supportsGoogle && (
+              <>
+                <button
+                  type="button"
+                  onClick={submitGoogleLogin}
+                  disabled={busy}
+                  className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-white/10 bg-white/[0.04] py-3 text-sm font-medium text-foreground transition hover:bg-white/[0.08] disabled:opacity-60"
+                >
+                  <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.54 5.54 0 0 1-2.4 3.63v3h3.86c2.26-2.09 3.56-5.17 3.56-8.87z" />
+                    <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z" />
+                    <path fill="#FBBC05" d="M5.27 14.29a7.18 7.18 0 0 1 0-4.58V6.62H1.29a11.98 11.98 0 0 0 0 10.76l3.98-3.09z" />
+                    <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
+                  </svg>
+                  {m.continueWithGoogle}
+                </button>
+                <div className="my-4 flex items-center gap-3">
+                  <span className="h-px flex-1 bg-white/10" />
+                  <span className="text-[11px] uppercase tracking-wider text-muted/60">
+                    {m.orDivider}
+                  </span>
+                  <span className="h-px flex-1 bg-white/10" />
+                </div>
+              </>
+            )}
             {/* tabs */}
             <div className="mb-6 flex rounded-xl border border-white/10 bg-white/[0.02] p-1">
               {(
