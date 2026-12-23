@@ -84,7 +84,7 @@ const en: ChartMessages = {
   colMonth: "Month",
   colDay: "Day",
   colHour: "Hour",
-  shishen: "Ten God",
+  shishen: "Ten Gods",
   canggan: "Hidden Stems",
   dayMaster: "Day Master",
   qiyun: "Luck begins",
@@ -394,7 +394,7 @@ export function getChartMessages(locale: Locale): ChartMessages {
 // ---------------------------------------------------------------------------
 
 const SHISHEN_EN: Record<string, string> = {
-  比肩: "Companion",
+  比肩: "Friend",
   劫财: "Rob Wealth",
   食神: "Eating God",
   伤官: "Hurting Officer",
@@ -432,7 +432,7 @@ export function shishenLabel(locale: Locale, value: string): string {
 // ---------------------------------------------------------------------------
 
 const SHENSHA_EN: Record<string, string> = {
-  天乙贵人: "Nobleman",
+  天乙贵人: "Heavenly Nobleman",
   天德: "Heavenly Virtue",
   月德: "Monthly Virtue",
   文昌: "Literary Star",
@@ -450,7 +450,7 @@ const SHENSHA_EN: Record<string, string> = {
   亡神: "Loss Star",
   "桃花/咸池": "Peach Blossom",
   孤辰: "Lonely Star",
-  寡宿: "Widowhood Star",
+  寡宿: "Solitary Star",
   "空亡/旬空": "Void",
   元辰: "Adversity Star",
   血刃: "Blood Blade",
