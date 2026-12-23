@@ -87,7 +87,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   // ---------------------------------------------------------------- 财运事业
   {
     id: "caishen",
-    image: "/shop/talisman/caishen.webp",
+    image: "/shop/talisman/caishen.jpg",
     price: 66,
     name: "Wealth Deity Talisman",
     nameZh: "财神符",
@@ -103,7 +103,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "piancai",
-    image: "/shop/talisman/piancai.webp",
+    image: "/shop/talisman/piancai.jpg",
     price: 66,
     name: "Windfall Talisman",
     nameZh: "偏财符",
@@ -118,7 +118,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "qingcaishen",
-    image: "/shop/talisman/qingcaishen.webp",
+    image: "/shop/talisman/qingcaishen.jpg",
     price: 66,
     name: "Invitation to the Wealth Deity",
     nameZh: "请财神符",
@@ -133,7 +133,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "shengguan",
-    image: "/shop/talisman/shengguan.webp",
+    image: "/shop/talisman/shengguan.jpg",
     price: 66,
     name: "Promotion Talisman",
     nameZh: "升官符",
@@ -148,7 +148,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "shiye",
-    image: "/shop/talisman/shiye.webp",
+    image: "/shop/talisman/shiye.jpg",
     price: 66,
     name: "Career Talisman",
     nameZh: "事业符",
@@ -163,7 +163,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "shiye-hehe",
-    image: "/shop/talisman/shiye-hehe.webp",
+    image: "/shop/talisman/shiye-hehe.jpg",
     price: 66,
     name: "Workplace Harmony Talisman",
     nameZh: "事业和合符",
@@ -180,7 +180,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   // ---------------------------------------------------------------- 姻缘人际
   {
     id: "hehe",
-    image: "/shop/talisman/hehe.webp",
+    image: "/shop/talisman/hehe.jpg",
     price: 66,
     name: "Harmony Union Talisman",
     nameZh: "和合符",
@@ -196,7 +196,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "baoyou-yinyuan",
-    image: "/shop/talisman/baoyou-yinyuan.webp",
+    image: "/shop/talisman/baoyou-yinyuan.jpg",
     price: 66,
     name: "Blessing of Marriage Talisman",
     nameZh: "保佑姻缘符",
@@ -213,7 +213,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     // id 保持 zhan-taohua 不变：历史订单和 product_stock 都按这个 id 记录，
     // 改了会断掉关联。符面实际写的是「招桃花」，所以展示文案已改为招桃花。
     id: "zhan-taohua",
-    image: "/shop/talisman/zhao-taohua.webp",
+    image: "/shop/talisman/zhao-taohua.jpg",
     price: 66,
     name: "Attracting Romance",
     nameZh: "招桃花符",
@@ -228,7 +228,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "guiren",
-    image: "/shop/talisman/guiren.webp",
+    image: "/shop/talisman/guiren.jpg",
     price: 66,
     name: "Benefactor Talisman",
     nameZh: "贵人符",
@@ -244,7 +244,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "fang-xiaoren",
-    image: "/shop/talisman/fang-xiaoren.webp",
+    image: "/shop/talisman/fang-xiaoren.jpg",
     price: 66,
     name: "Guarding Against Ill-Wishers",
     nameZh: "防小人符",
@@ -261,7 +261,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   // ---------------------------------------------------------------- 平安护身
   {
     id: "jiankang",
-    image: "/shop/talisman/jiankang.webp",
+    image: "/shop/talisman/jiankang.jpg",
     price: 66,
     name: "Wellness Talisman",
     nameZh: "健康符",
@@ -276,7 +276,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "quxie",
-    image: "/shop/talisman/quxie.webp",
+    image: "/shop/talisman/quxie.jpg",
     price: 66,
     name: "Warding-Off Charm",
     nameZh: "驱邪符",
@@ -291,7 +291,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "qugui",
-    image: "/shop/talisman/qugui.webp",
+    image: "/shop/talisman/qugui.jpg",
     price: 66,
     name: "Ghost-Warding Charm",
     nameZh: "驱鬼符",
@@ -308,7 +308,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   // ---------------------------------------------------------------- 化煞转运
   {
     id: "baijie",
-    image: "/shop/talisman/baijie.webp",
+    image: "/shop/talisman/baijie.jpg",
     price: 66,
     name: "Hundred Resolutions Talisman",
     nameZh: "百解符咒",
@@ -323,7 +323,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   },
   {
     id: "zhuanyun",
-    image: "/shop/talisman/zhuanyun.webp",
+    image: "/shop/talisman/zhuanyun.jpg",
     price: 66,
     name: "Turning-Fortune Talisman",
     nameZh: "转运符",
@@ -340,7 +340,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   // ---------------------------------------------------------------- 私人定制
   {
     id: "custom",
-    image: "/shop/talisman/custom.webp",
+    image: "/shop/talisman/custom.jpg",
     price: 99,
     name: "Custom Talisman",
     nameZh: "私人定制符",
