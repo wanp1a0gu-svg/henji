@@ -19,7 +19,7 @@ export const labels: Record<Locale, string> = {
 
 const messages: Record<Locale, any> = {
   en: {
-    nav: { home: "Home", features: "Explore", advisor: "Advisor", courses: "Courses", shop: "Shop", bazi: "Bazi Reading", tarot: "Tarot Reading", bagua: "I Ching", ziwei: "Zi Wei", learn: "Learn", about: "About" },
+    nav: { home: "Home", features: "Explore", advisor: "Advisor", courses: "Courses", shop: "Shop", bazi: "BaZi Reading", tarot: "Tarot Reading", bagua: "I Ching", ziwei: "Zi Wei", learn: "Learn", about: "About" },
     hero: {
       eyebrow: "Eastern Wisdom Meets Modern Life",
       title: "Traces",
@@ -33,7 +33,7 @@ const messages: Record<Locale, any> = {
       subtitle: "Why Traces",
       title: "Guidance for Modern Life",
       personal: { title: "Personalized", desc: "Every reading is tailored to your unique birth chart, not a generic horoscope." },
-      wisdom: { title: "Ancient Wisdom", desc: "Rooted in classical Chinese metaphysics: Bazi, Five Elements, and Ten Gods." },
+      wisdom: { title: "Ancient Wisdom", desc: "Rooted in classical Chinese metaphysics: BaZi, Five Elements, and Ten Gods." },
       clarity: { title: "Clear Direction", desc: "Get practical insights on career, relationships, wealth, and life timing." }
     },
     courses: {
@@ -43,7 +43,7 @@ const messages: Record<Locale, any> = {
       viewAll: "View all courses",
       detail: "Details",
       items: [
-        { title: "Bazi Fundamentals", desc: "Master the ten heavenly stems, twelve earthly branches, and the five elements in 8 lessons.", price: "$49" },
+        { title: "BaZi Fundamentals", desc: "Master the ten heavenly stems, twelve earthly branches, and the five elements in 8 lessons.", price: "$49" },
         { title: "Relationship Compatibility", desc: "Understand love, marriage, and partnership through the lens of Chinese astrology.", price: "$79" },
         { title: "Career & Wealth Destiny", desc: "Read your chart for career direction, wealth timing, and life opportunities.", price: "$99" }
       ],
@@ -54,11 +54,11 @@ const messages: Record<Locale, any> = {
     },
     cta: {
       title: "Ready to understand your destiny?",
-      subtitle: "Book a personal Bazi reading and receive a detailed report written just for you.",
+      subtitle: "Book a personal BaZi reading and receive a detailed report written just for you.",
       button: "Get Your Reading"
     },
     bazi: {
-      title: "Personal Bazi Reading",
+      title: "Personal BaZi Reading",
       subtitle: "A detailed report written just for you",
       intro: "Provide your birth date and time. Our system combines classical Chinese metaphysics with modern AI to craft your personal reading.",
       formTitle: "Your Birth Information",
@@ -68,7 +68,7 @@ const messages: Record<Locale, any> = {
       birthDate: "Birth Date",
       birthTime: "Birth Time",
       birthPlace: "Birth Place",
-      birthPlacePlaceholder: "e.g. Dandong, Liaoning / Beijing / New York",
+      birthPlacePlaceholder: "e.g. New York, London, Beijing",
       birthPlaceTip: "Used for true solar time correction (longitude difference + equation of time) to improve the accuracy of the hour pillar.",
       gender: "Gender",
       male: "Male",
@@ -85,18 +85,18 @@ const messages: Record<Locale, any> = {
       generating: "Analyzing your chart...",
       required: "Please enter your birth date and select gender.",
       error: "Could not generate reading. Please try again.",
-      reportTitle: "Your Bazi Reading",
+      reportTitle: "Your BaZi Reading",
       reset: "Start Over",
       includes: {
         report: "Detailed PDF-style written report",
-        time: "Delivered within 48 hours",
+        time: "Generated within minutes",
         privacy: "Strict confidentiality guaranteed"
       },
       secureNote: "Secure checkout via PayPal",
       disclaimer: "For cultural interest and entertainment only — not medical, legal, or financial advice.",
       note: "Secure checkout via PayPal. All readings are confidential."
     },
-    paypal: { success: "Payment successful! We will send your reading to your PayPal email.", error: "Payment could not be completed. Please try again." },
+    paypal: { success: "Payment successful! Generating your full reading now.", error: "Payment could not be completed. Please try again." },
     footer: { copyright: "© 2026 Traces. All rights reserved.", tagline: "Guidance rooted in tradition, delivered with care." }
   },
   zh: {
