@@ -32,6 +32,8 @@ export interface ShopMessages {
   soldOut: string;
   /** 用 {n} 占位 */
   onlyLeft: string;
+  craftLabel: string;
+  shipLabel: string;
 }
 
 const SHOP: Record<Locale, ShopMessages> = {
@@ -42,7 +44,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Bestseller",
     badgePremium: "Premium",
     badgeNew: "New",
-    buy: "Buy with PayPal",
+    buy: "Acquire",
     comingSoon: "Checkout is opening soon — we're finalizing payment setup.",
     shipping: "Free worldwide shipping · Ships from China · 2–4 weeks with tracking",
     natural: "Each talisman is brushed by hand — slight differences in brushwork and color are normal.",
@@ -60,6 +62,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "How to use",
     soldOut: "Sold out",
     onlyLeft: "{n} left",
+    craftLabel: "Handcrafted Form",
+    shipLabel: "Worldwide Shipping",
   },
   zh: {
     eyebrow: "精选商城",
@@ -68,7 +72,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "热卖",
     badgePremium: "典藏",
     badgeNew: "新品",
-    buy: "PayPal 购买",
+    buy: "请符结缘",
     comingSoon: "结算通道即将开通，正在完成支付配置。",
     shipping: "全球包邮 · 中国发货 · 2–4 周送达（含追踪号）",
     natural: "逐张手绘，笔迹与色泽略有差异属正常现象。",
@@ -86,6 +90,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "使用方式",
     soldOut: "已售罄",
     onlyLeft: "仅剩 {n} 件",
+    craftLabel: "传统形制",
+    shipLabel: "全球直邮",
   },
   ja: {
     eyebrow: "セレクトショップ",
@@ -94,7 +100,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "人気",
     badgePremium: "プレミアム",
     badgeNew: "新着",
-    buy: "PayPal で購入",
+    buy: "お迎えする",
     comingSoon: "決済準備中です。まもなくご利用いただけます。",
     shipping: "全世界送料無料 · 中国発送 · 2〜4週間（追跡番号あり）",
     natural: "一枚ずつ手描きのため、筆跡や色に多少の差があります。",
@@ -112,6 +118,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "使い方",
     soldOut: "売り切れ",
     onlyLeft: "残り {n} 点",
+    craftLabel: "伝統の製法",
+    shipLabel: "世界発送",
   },
   ko: {
     eyebrow: "셀렉트 숍",
@@ -120,7 +128,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "베스트",
     badgePremium: "프리미엄",
     badgeNew: "신상품",
-    buy: "PayPal로 구매",
+    buy: "소장하기",
     comingSoon: "결제 시스템을 준비 중입니다. 곧 열립니다.",
     shipping: "전 세계 무료배송 · 중국 발송 · 2~4주(운송장 포함)",
     natural: "한 장씩 직접 그려 필체와 색에 차이가 있을 수 있습니다.",
@@ -138,6 +146,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "사용법",
     soldOut: "품절",
     onlyLeft: "{n}개 남음",
+    craftLabel: "전통 수작업",
+    shipLabel: "전 세계 배송",
   },
   es: {
     eyebrow: "Tienda",
@@ -146,7 +156,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Más vendido",
     badgePremium: "Premium",
     badgeNew: "Nuevo",
-    buy: "Comprar con PayPal",
+    buy: "Adquirir",
     comingSoon: "El pago estará disponible muy pronto — estamos finalizando la configuración.",
     shipping: "Envío mundial gratuito · Desde China · 2–4 semanas con seguimiento",
     natural: "Cada talismán está dibujado a mano: pequeñas diferencias son normales.",
@@ -164,6 +174,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "Cómo usarlo",
     soldOut: "Agotado",
     onlyLeft: "Quedan {n}",
+    craftLabel: "Artesanía tradicional",
+    shipLabel: "Envío mundial",
   },
   fr: {
     eyebrow: "Boutique",
@@ -172,7 +184,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Best-seller",
     badgePremium: "Premium",
     badgeNew: "Nouveau",
-    buy: "Acheter avec PayPal",
+    buy: "Acquérir",
     comingSoon: "Le paiement ouvrira bientôt — nous finalisons la configuration.",
     shipping: "Livraison mondiale offerte · Depuis la Chine · 2 à 4 semaines avec suivi",
     natural: "Chaque talisman est tracé à la main : de légères différences sont normales.",
@@ -190,6 +202,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "Mode d'emploi",
     soldOut: "Épuisé",
     onlyLeft: "Plus que {n}",
+    craftLabel: "Savoir-faire",
+    shipLabel: "Livraison mondiale",
   },
   de: {
     eyebrow: "Shop",
@@ -198,7 +212,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Bestseller",
     badgePremium: "Premium",
     badgeNew: "Neu",
-    buy: "Mit PayPal kaufen",
+    buy: "Erwerben",
     comingSoon: "Der Checkout öffnet bald — wir schließen die Zahlungseinrichtung ab.",
     shipping: "Weltweiter Gratisversand · Versand aus China · 2–4 Wochen mit Sendungsverfolgung",
     natural: "Jeder Talisman ist handgezeichnet — leichte Unterschiede sind normal.",
@@ -216,6 +230,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "Anwendung",
     soldOut: "Ausverkauft",
     onlyLeft: "Nur noch {n}",
+    craftLabel: "Handwerkskunst",
+    shipLabel: "Weltweiter Versand",
   },
   pt: {
     eyebrow: "Loja",
@@ -224,7 +240,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Mais vendido",
     badgePremium: "Premium",
     badgeNew: "Novo",
-    buy: "Comprar com PayPal",
+    buy: "Adquirir",
     comingSoon: "O pagamento abrirá em breve — estamos finalizando a configuração.",
     shipping: "Frete grátis mundial · Enviado da China · 2–4 semanas com rastreio",
     natural: "Cada talismã é desenhado à mão — pequenas diferenças são normais.",
@@ -242,6 +258,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "Como usar",
     soldOut: "Esgotado",
     onlyLeft: "Restam {n}",
+    craftLabel: "Artesanato tradicional",
+    shipLabel: "Envio mundial",
   },
   ru: {
     eyebrow: "Магазин",
@@ -250,7 +268,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "Хит продаж",
     badgePremium: "Премиум",
     badgeNew: "Новинка",
-    buy: "Купить через PayPal",
+    buy: "Приобрести",
     comingSoon: "Оплата скоро откроется — мы завершаем настройку.",
     shipping: "Бесплатная доставка по миру · Из Китая · 2–4 недели с трекингом",
     natural: "Каждый талисман написан от руки — небольшие различия нормальны.",
@@ -268,6 +286,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "Как использовать",
     soldOut: "Распродано",
     onlyLeft: "Осталось {n}",
+    craftLabel: "Ручная работа",
+    shipLabel: "Доставка по миру",
   },
   ar: {
     eyebrow: "المتجر",
@@ -276,7 +296,7 @@ const SHOP: Record<Locale, ShopMessages> = {
     badgeBest: "الأكثر مبيعاً",
     badgePremium: "مميز",
     badgeNew: "جديد",
-    buy: "الشراء عبر PayPal",
+    buy: "اقتناء",
     comingSoon: "سيتوفر الدفع قريباً — نعمل على إنهاء إعداد الدفع.",
     shipping: "شحن مجاني عالمي · من الصين · 2-4 أسابيع مع رقم تتبع",
     natural: "كل تميمة مرسومة يدويًا — الاختلافات البسيطة طبيعية.",
@@ -294,6 +314,8 @@ const SHOP: Record<Locale, ShopMessages> = {
     usageLabel: "طريقة الاستخدام",
     soldOut: "نفدت الكمية",
     onlyLeft: "بقي {n}",
+    craftLabel: "حرفية تقليدية",
+    shipLabel: "شحن عالمي",
   },
 };
 
